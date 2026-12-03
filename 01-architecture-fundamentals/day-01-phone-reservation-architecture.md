@@ -1,0 +1,2 @@
+Day 1, iPhone reservation system architecture. 
+Problem statement: ten customers are trying to purchase three available iPhones simultaneously. The system must prevent overselling. Allow customers to add products to their carts without reserving stock. Reserve inventory when a customer starts checkout. Give the customer three minutes to complete payment. Release inventory when payment fails or the reservation expires. Confirm the order only after valid payment success.
